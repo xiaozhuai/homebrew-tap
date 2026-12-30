@@ -1,8 +1,8 @@
 class Appsideload < Formula
   desc "Generate iOS provisioning profiles, re-sign IPAs, and install them on devices"
   homepage "https://github.com/xiaozhuai/AppSideload"
-  url "https://github.com/xiaozhuai/AppSideload/releases/download/v0.1.1/appsideload.tar.gz"
-  sha256 "6c5571dfaaa9a9f6677b28eea5ebf10d2b57d9fffeb485091ddcb4484fd987ab"
+  url "https://github.com/xiaozhuai/AppSideload/releases/download/v0.1.2/appsideload.tar.gz"
+  sha256 "ad56de6f3e6a40ef7a37cb2e5f848263e2c1666bfc707b786be24801ec185498"
   head "https://github.com/xiaozhuai/AppSideload.git", branch: "master"
 
   livecheck do
